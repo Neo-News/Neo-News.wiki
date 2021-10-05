@@ -1,4 +1,6 @@
-<h2>neonews 프로젝트</h2> 
+<h2>neonews 프로젝트 </h2> 
+
+### :point_right: :point_right: sidebar참조 :point_right: :point_right: 
 
 ## 개발환경
 - IDE : Visual Studio Code
@@ -30,5 +32,4 @@
 
 <br>
 
-### :point_right: sidebar참조 :point_right: 
 
