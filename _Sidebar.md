@@ -2,6 +2,16 @@
 <a href=''>개발하게 된 배경</a>    
 <br>
 <br>
+
+<details>
+<summary>
+:bookmark_tabs: Tech
+</summary>
+<ul>
+<li> <a href=''> </a></li>
+</ul>
+</details>
+
 <details>
 <summary>
 :bookmark_tabs:  Refactor
@@ -13,7 +23,7 @@
 
 <details>
 <summary>
-:bookmark_tabs: Tech
+:bookmark_tabs: Error Correction
 </summary>
 <ul>
 <li> <a href=''> </a></li>
