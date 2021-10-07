@@ -11,6 +11,15 @@
 </ul>
 </details>
 
+<details>
+<summary>
+:bookmark_tabs: Tech
+</summary>
+<ul>
+<li> <a href=''> </a></li>
+</ul>
+</details>
+
 <br>
 
 <h2>History</h2>
