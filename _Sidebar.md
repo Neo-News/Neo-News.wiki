@@ -9,14 +9,6 @@
 </summary>
 <ul>
 <li> <a href='https://github.com/Neo-News/Neo-News/wiki/Celery%EC%99%80-Beat-%EA%B0%9C%EB%B0%9C%EC%9A%A9%EA%B3%BC-%EB%B0%B0%ED%8F%AC%EC%9A%A9'>celery와 beat</a></li>
-</ul>
-</details>
-
-<details>
-<summary>
-:bookmark_tabs: Tech
-</summary>
-<ul>
 <li> <a href='https://github.com/Neo-News/Neo-News/wiki/scrapping'>celery와 beat</a></li>
 </ul>
 </details>
