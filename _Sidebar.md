@@ -1,14 +1,7 @@
-<details>
-<summary>
-:bookmark_tabs: Tech
-</summary>
-<ul>
-<li> <a href=''>REST API</a></li>
-<li> <a href=''>MongoDB</a></li>
-<li> <a href=''>Swagger</a></li>
-</ul>
-</details>
-
+<h2> v1.0 </h2>
+<a href='https://github.com/heejung-gjt/market/wiki/%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B2%8C-%EB%90%9C-%EB%B0%B0%EA%B2%BD'>개발하게 된 배경</a>    
+<br>
+<br>
 
 <details>
 <summary>
@@ -21,14 +14,24 @@
 
 <details>
 <summary>
-:bookmark_tabs: Error Correction
+:bookmark_tabs: Tech
 </summary>
 <ul>
-<li> <a href=''></a></li>
+<li> <a href='https://github.com/Neo-News/Neo-News/wiki/Celery%EC%99%80-Beat-%EA%B0%9C%EB%B0%9C%EC%9A%A9%EA%B3%BC-%EB%B0%B0%ED%8F%AC%EC%9A%A9'>celery와 beat</a></li>
+<li> <a href='https://github.com/Neo-News/Neo-News/wiki/scrapping'>scrapping</a></li>
+
 </ul>
 </details>
 
+<details>
+<summary>
+:bookmark_tabs: Error Correction
+</summary>
+<ul>
+<li> <a href='https://github.com/Neo-News/Neo-News/wiki/%EA%B0%80%EC%83%81%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%EC%8B%9C-jupyter-notebook-%EB%94%B0%EB%A1%9C-install%ED%95%98%EC%97%AC-%EC%82%AC%EC%9A%A9'>가상환경안에서의 jupyter</a></li>   
 
+</ul>
 
-
-
+<h2>History</h2>
+<a href='https://github.com/Neo-News/Neo-News/wiki/v1.0'>v1.0</a>
+ <br>
