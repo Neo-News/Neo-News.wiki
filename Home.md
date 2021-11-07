@@ -15,16 +15,4 @@
 
 <br>
 
-|라이브러리| Appliance|
-|----|----|
-|beautifulsoup4 4.9.3||
-|requests 2.25.1| |
-|celery 5.1.2||
-|amqp 5.0.6||
-|django-celery-beat 2.2.1||
-|django-environ 0.4.5||
-|python-crontab 2.5.1||
-|boto3 1.17.109||   
-
-
 
