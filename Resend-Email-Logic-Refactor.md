@@ -55,31 +55,31 @@ class VerifyEmailMixin():
 class VerifyEmailMixin():
     def send_verify_email(self, request, dto:ResendDto, signup_form, email):
         try:
-            if signup_form.is_valid():
-                if email == 'new':
-                   pass 
+            if email == 'new':
+                    pass
 
-                elif email == 'again':      
-                    user = User.objects.get(email=dto.email)
-                    resend_email_user = User.objects.get(email=dto.resend_email)
-                    
-                    if user != resend_email_user:
-                        context = context_infor(msg='이메일을 확인해주세요 !', error=True)
-                        
-                        return context
-
-                    if user.is_active == False:
-                        user = UserService.update(dto.email, dto.resend_email)
-                        mail_title, message_data, mail_to = UserEmailVerifyService.verify_email_user(request, user.pk, dto.resend_email)
-                        
-                        send_email.delay(mail_title, message_data, mail_to)
-                        
-                        context = context_infor(msg='이메일을 인증해 회원가입을 완료하세요!', error=False)
-                        
-                        return context
+            elif email == 'again':      
+                user = User.objects.get(email=dto.email)
+                resend_email_user = User.objects.get(email=dto.resend_email)
                 
+                if user != resend_email_user:
+                    context = context_infor(msg='이메일을 확인해주세요 !', error=True)
+                    
+                    return context
+
+                if user.is_active == False:
+                    user = UserService.update(dto.email, dto.resend_email)
+                    mail_title, message_data, mail_to = UserEmailVerifyService.verify_email_user(request, user.pk, dto.resend_email)
+                    
+                    send_email.delay(mail_title, message_data, mail_to)
+                    
+                    context = context_infor(msg='이메일을 인증해 회원가입을 완료하세요!', error=False)
+                    
+                    return context
+            
         except User.DoesNotExist:
             context = context_infor(msg='회원가입부터 해주세요', error=True)
                         
             return context
+
 ```
