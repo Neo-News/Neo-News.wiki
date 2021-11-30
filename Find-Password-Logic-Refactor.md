@@ -1,3 +1,9 @@
+### 비밀번호 찾기 리팩토링 한 이유
+
+<br>
+
+각각의 view의 가독성이 좋지 않아 로직의 흐름을 읽기 힘들었다. 
+
 ```python
 class FindPasswordEmailView(View):
     '''
@@ -26,8 +32,9 @@ class FindPasswordEmailView(View):
         return VaildEmailDto(
             email = data.get('email')
         )
+```
 
-
+```python
 class AuthNumConfirmView(View):
     '''
     description: 인증번호 유효성 검증, 검증 후 비밀번호 변경 view로 이동
@@ -62,8 +69,8 @@ class AuthNumConfirmView(View):
             email=data.get('email'),
             valid_num=data.get('valid_num')
         )
-
-
+```
+```python
 @method_decorator(csrf_exempt, name='dispatch') 
 class ValidChangePwdView(View):
     '''
