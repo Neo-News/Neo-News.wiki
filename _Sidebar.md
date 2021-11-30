@@ -6,6 +6,7 @@
 </summary>
 <ul>
 <li> <a href='https://github.com/Neo-News/Neo-News/wiki/Send-Email-Logic-Refactor'>이메일 인증과 재인증</a></li>
+<li> <a href='https://github.com/Neo-News/Neo-News/wiki/Find-Password-Logic-Refactor'>비밀번호 찾기</a></li>
 </ul>
 </details>
 
