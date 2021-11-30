@@ -10,19 +10,26 @@
 
 # user/views.py UserSignupView
 
-if signup_form.is_valid():
-    data = self._build_signup_dto(signup_form)
-    user = UserService.create(data)
-    mail_title, message_data, mail_to = UserEmailVerifyService.verify_email_user(request, user.pk, signup_form.email)
-    send_email.delay(mail_title, message_data, mail_to)
-    context = context_infor(error='이메일을 인증해 회원가입을 완료하세요!', is_error=False)
-    return JsonResponse(context)
+if request.is_ajax():
+   signup_form = SignupForm(json.loads(request.body))
+   if signup_form.is_valid():
+      data = self._build_signup_dto(signup_form)
+      user = UserService.create(data)
+      mail_title, message_data, mail_to = UserEmailVerifyService.verify_email_user(request, user.pk, signup_form.email)
+      send_email.delay(mail_title, message_data, mail_to)
+      context = context_infor(error='이메일을 인증해 회원가입을 완료하세요!', is_error=False)
+      return JsonResponse(context)
 ```
 <br>
 
 > SignupView 리팩토링 후
+
+send_verify_email 메소드에서 이메일 인증과 이메일 재 인증의 처리가 이뤄질 수 있도록 수정했다
+
 ```python
     def post(self, request, *args, **kwargs):
+        signup_form = SignupForm(json.loads(request.body))
+
         if request.is_ajax():
             signup_form = SignupForm(json.loads(request.body))
             data = self._build_signup_dto(request)
