@@ -5,7 +5,7 @@
 :bookmark_tabs:  Refactor
 </summary>
 <ul>
-<li> <a href=''> </a></li>
+<li> <a href='https://github.com/Neo-News/Neo-News/wiki/Resend-Email-Logic-Refactor'>이메일 재인증</a></li>
 </ul>
 </details>
 
